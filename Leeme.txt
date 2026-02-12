@@ -1,0 +1,40 @@
+===========================================================
+SISTEMA DE VIDEO CLUB APEC - FASE 1 (MANTENIMIENTOS)
+===========================================================
+
+DESCRIPCIÓN:
+Este proyecto es la primera fase de un sistema de gestión de Video Club.
+Permite la administración de Géneros, Elenco, Empleados, Clientes
+y Artículos mediante una arquitectura de capas (Modelos y DAOs)
+conectada a una base de datos MySQL.
+
+REQUISITOS DEL SISTEMA:
+1. Java JDK 17 o superior.
+2. MySQL Server 8.0+.
+3. Driver JDBC: mysql-connector-j-8.x.jar (debe estar en el Classpath).
+
+CONFIGURACIÓN DE LA BASE DE DATOS:
+1. El script de creación y los datos iniciales se encuentran en:
+   /src/DB/VideoClub_Entrega1.sql
+2. Las credenciales configuradas en los archivos DAO son:
+   - URL: jdbc:mysql://localhost:3306/VideoClub_APEC
+   - Usuario: root
+   - Clave: 1234
+   *Nota: Si su clave de MySQL es distinta, favor actualizarla en los archivos DAO.*
+
+INSTRUCCIONES DE USO:
+1. Ejecutar la clase 'Main.java'.
+2. Utilizar el menú interactivo para registrar datos.
+3. Para visualizar la información, seleccionar la opción "VER REPORTES",
+   la cual abrirá ventanas con tablas (JTable) recuperando datos
+   reales de la BD.
+
+ESTRUCTURA DEL PROYECTO:
+- /src: Código fuente (.java).
+- /src/DB: Script de exportación de la Base de Datos.
+- VisualizadorReportes: Clase encargada de la interfaz gráfica de reportes.
+
+DESARROLLADO POR: Ezequiel Pozo
+ASIGNATURA: Ingeniería de Software
+PROFESOR: Juan Valdez
+===========================================================
